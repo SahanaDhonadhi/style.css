@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+.about, .projects {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #263b80;
+    margin-bottom: 15px;
+}
+
+.project-card {
+    background: #eef1ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .about, .projects {
+        margin: 15px;
+        padding: 20px;
+    }
+}
